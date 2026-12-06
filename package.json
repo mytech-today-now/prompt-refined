@@ -1,7 +1,7 @@
 {
   "name": "prompt-refined",
   "version": "1.0.0",
-  "description": "Three independent assets for improving prompt quality. Use them on their own — they are not chained.",
+  "description": "Reusable AI prompts and guidance for prompt refinement, development workflows, and HTML reports.",
   "main": "index.js",
   "directories": {
     "test": "tests"
@@ -11,7 +11,14 @@
     "type": "git",
     "url": "git+https://github.com/mytech-today-now/prompt-refined.git"
   },
-  "keywords": [],
+  "keywords": [
+    "ai-prompts",
+    "prompt-engineering",
+    "prompt-templates",
+    "prompt-refinement",
+    "html-reports",
+    "report-generation"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
