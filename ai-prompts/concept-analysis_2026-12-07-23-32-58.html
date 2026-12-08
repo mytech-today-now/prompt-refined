@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" data-report-style="basic" data-color-mode="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Kyle Rode, myTech.Today">
+  <meta name="generator" content="myTech.Today prompt-refined report workflow">
+  <meta name="report-repository" content="external-input-root: Prompt Processor local documentation">
+  <meta name="report-repository-author" content="Not identified from available repository evidence">
+  <title>Prompt Processor concept analysis - 2026-12-07</title>
+  <link rel="stylesheet" href="https://mytech.today/tools/m/config/prompts/style.css">
+</head>
+<body>
+  <header class="report-header">
+    <p class="report-meta">Concept analysis | Created 2026-12-07 23:32:58 CST (America/Chicago) | Input: external-input-root/docs/</p>
+    <h1 class="report-title">Prompt Processor concept analysis</h1>
+    <div class="report-attribution">
+      <p><strong>Analyzed scope:</strong> Prompt Processor planning documents in the external local input scope <code>external-input-root/docs/</code>.</p>
+      <p><strong>Source checkout:</strong> prompt-processor, branch <code>main</code>, HEAD <code>6d08a7c</code>. The selected <code>docs/</code> files are untracked and are not represented by that commit. No source repository URL was verified because no origin remote is configured.</p>
+      <p><strong>Project author or maintainer:</strong> Not identified from available repository evidence.</p>
+      <p><strong>Report author:</strong> Kyle Rode, using myTech.Today's prompt-refined report workflow.</p>
+    </div>
+    <fieldset class="report-preferences" data-report-preferences disabled aria-describedby="report-preferences-status">
+      <legend>Report appearance</legend>
+      <label for="report-style"><span>Report style</span>
+        <select id="report-style" data-report-style-control aria-label="Report style">
+          <option value="basic" selected>Basic</option>
+          <option value="minimal">Minimal</option>
+          <option value="full">Full &amp; complete style</option>
+        </select>
+      </label>
+      <label for="color-mode"><span>Color mode</span>
+        <select id="color-mode" data-color-mode-control aria-label="Color mode">
+          <option value="system" selected>System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+      <p class="preferences-status" id="report-preferences-status" data-preferences-status role="status" aria-live="polite">JavaScript has not initialized appearance controls. A persistent message means the shared script did not complete initialization.</p>
+    </fieldset>
+    <p class="issue-progress-storage-status" data-issue-progress-status role="status" aria-live="polite">JavaScript has not initialized issue progress controls. A persistent message means the shared script did not complete initialization.</p>
+    <div class="company-profile">
+      <p>myTech.Today is a Midwestern technology company.</p>
+      <div class="company-info-grid">
+        <section class="company-info-card">
+          <h2>Our Services</h2>
+          <ul class="company-services">
+            <li>IT Consulting and Support</li>
+            <li>Custom PowerShell Automation and Scripting</li>
+            <li>Infrastructure Optimization and System Administration</li>
+            <li>Cloud Integration (Azure, AWS, GCS, Microsoft 365)</li>
+            <li>Network Design and Management</li>
+            <li>Cybersecurity and Compliance Solutions</li>
+            <li>Database Management and Custom Development</li>
+            <li>System Setup, Upgrades, and Troubleshooting</li>
+            <li>Virus and Spyware Removal</li>
+            <li>Hardware Procurement, Installation, and Configuration</li>
+          </ul>
+          <h3>Service Area</h3>
+          <ul><li>Omaha, NE</li><li>Lincoln, NE</li></ul>
+        </section>
+        <section class="company-info-card">
+          <h2>Why Choose myTech.Today?</h2>
+          <ul>
+            <li>20+ years of IT consulting and software development experience</li>
+            <li>Personalized service to 190+ satisfied clients</li>
+            <li>5-star review rating with consistent 24-hour solution delivery</li>
+            <li>Payment-upon-success terms available</li>
+            <li>Expertise in Windows automation, PowerShell scripting, and system optimization</li>
+          </ul>
+          <h3>Contact Information</h3>
+          <ul>
+            <li><a href="mailto:sales@mytech.today">sales@mytech.today</a></li>
+            <li><a href="mailto:support@mytech.today">support@mytech.today</a></li>
+            <li><a href="https://mytech.today">mytech.today</a></li>
+            <li><a href="https://github.com/mytech-today-now">@mytech-today-now</a></li>
+            <li><a href="https://linkedin.com/in/kylerode">linkedin.com/in/kylerode</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+    <noscript><p>This report remains readable without JavaScript. It defaults to Basic styling and System color mode. Interactive enhancements require JavaScript.</p></noscript>
+  </header>
+  <nav aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#synthetic-persona-and-response">Synthetic persona and response</a></li>
+      <li><a href="#local-embedding-rating">Local embedding rating</a></li>
+      <li><a href="#what-the-documents-say">What the documents say</a></li>
+      <li><a href="#first-customer-hypothesis">First-customer hypothesis</a></li>
+      <li><a href="#engineering-and-ai-token-estimate">Engineering and AI token estimate</a></li>
+      <li><a href="#project-budget-start-to-first-customer">Project budget: start to first customer</a></li>
+      <li><a href="#sources-and-method">Sources and method</a></li>
+      <li><a href="#solo-unpaid-ai-vibe-coder-budget">Solo unpaid AI-vibe-coder budget</a></li>
+    </ol>
+  </nav>
+  <main class="report-main">
+    <section id="summary" class="report-summary">
+      <h2>Summary</h2>
+      <p>Prompt Processor is a proposed local-first workbench for making multi-step AI workflows repeatable and reviewable. The plan combines ordered prompt templates, local session storage, user-selected Ollama or hosted providers, user-owned provider credentials, importable sources, and a synthetic Customer Opinion workflow. These are design proposals, not implemented capabilities. <code>external-input-root/docs/mvp-product-spec.md:7-19,37-56</code></p>
+      <p><strong>Potential:</strong> the concept addresses a concrete workflow problem for people who repeatedly transform or analyze text with prompt chains. Its clearest product value is the combination of visible step-by-step outputs and explicit control over local versus hosted processing. <em>Hypothesis</em>, grounded in the stated user scenarios and product goals. <code>external-input-root/docs/mvp-product-spec.md:13-19,23-35</code></p>
+      <p><strong>Strongest concern:</strong> the proposed MVP spans document parsing, six named hosted providers plus local model setup, credential encryption, passkeys, account APIs, billing, URL-fetch defenses, accessibility, and security review, while the input contains plans only. Stack, supported platforms, provider selection, currency, tax treatment, account recovery, support, and release ownership remain unresolved. <code>external-input-root/docs/mvp-product-spec.md:37-56; external-input-root/docs/mvp-implementation-guide.md:5-21; external-input-root/docs/mvp-launch-plan.md:29-40,110-112</code></p>
+      <p>The one synthetic response was conditionally interested but raised a runtime and reliability concern. That is a single model-generated hypothesis, not customer demand. The semantic-similarity PMF is not a calibrated purchase probability or a human rating. The analysis prompt's anchor sets also differ from the product specification in wording for sets 2-6, which can change results and needs a canonical version before product implementation. <code>external-input-root/docs/mvp-product-spec.md:146-160,162-173</code>; <a href="https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/concept-analysis.md">concept-analysis.md:49-103</a></p>
+    </section>
+    <section id="synthetic-persona-and-response">
+      <h2>Synthetic persona and response</h2>
+      <p><strong>Persona:</strong> an unnamed synthetic individual who writes or imports material and wants to improve, analyze, transform, or continue it through reusable prompts. The source documents provide no age, gender, income, location, or personal identity; those attributes remain unspecified. <code>external-input-root/docs/mvp-product-spec.md:23-35</code></p>
+      <p><strong>Question:</strong> How likely are you to purchase this product?</p>
+      <blockquote><p>Honestly, I&#39;d be interested in trying this product if it can help me streamline my research workflow and get more accurate feedback on my writing projects - that&#39;s something I&#39;ve been struggling with lately. My main concern is that without any runtime evidence, I&#39;m not sure how reliable the tool will be or if it&#39;ll hold up to the demands of heavy use, but the potential benefits sound promising.</p></blockquote>
+      <p><strong>Response themes:</strong> possible value is a smoother research workflow and feedback on writing; concerns are the lack of runtime evidence and unknown reliability under heavier use; interest is conditional on the workflow benefit being real. The response's phrase “more accurate feedback” is an unsupported synthetic belief. The product docs explicitly say SSR is unvalidated and prohibit claims of human-equivalent reliability without a separate study. <code>external-input-root/docs/mvp-product-spec.md:19,159-160</code></p>
+      <p><strong>Generation:</strong> local Ollama runtime 0.32.1; successful model <code>llama3.2:latest</code>; temperature 0.5. The local API reported 229 prompt-evaluation tokens and 80 generated tokens for this response. An initial local request with <code>qwen3.6:latest</code> did not return before the 180-second call timeout; no response from that model was used. The completed response came from llama3.2. One response was generated; no stability mode or second sample was requested. These counts cover this report's synthetic response only, not software-development usage.</p>
+    </section>
+    <section id="local-embedding-rating">
+      <h2>Local embedding rating</h2>
+      <p>This is one synthetic sample. It is a similarity distribution over fixed anchor wording, not a measured probability that a real person will purchase the product and not an observed human rating.</p>
+      <dl>
+        <dt>Local runtime</dt><dd>Ollama 0.32.1, reachable on 2026-12-07.</dd>
+        <dt>Embedding model</dt><dd><code>embeddinggemma:300m</code>; the installed tag was confirmed locally and the API returned this model name.</dd>
+        <dt>API call</dt><dd>POST to the local <code>/api/embed</code> endpoint with a batch input array and <code>truncate:false</code>. The response fields observed were <code>model</code>, <code>embeddings</code>, <code>total_duration</code>, <code>load_duration</code>, and <code>prompt_eval_count</code>.</dd>
+        <dt>Vectors</dt><dd>31 returned vectors, one complete response plus 30 fixed anchors; all were finite, nonzero, and 768 dimensions. The request set <code>truncate:false</code>, so oversize input would fail instead of being silently truncated; the batch succeeded. No raw vectors are published.</dd>
+        <dt>Generation model</dt><dd><code>llama3.2:latest</code>, separate from the embedding model; temperature 0.5.</dd>
+      </dl>
+      <h3>Fixed anchors, cosine similarities, and adjusted scores</h3>
+      <p>Wording below follows the active concept-analysis prompt exactly. Similarities are cosine(response vector, anchor vector). For each set, adjusted score = similarity minus that set's minimum.</p>
+      <table class="report-table">
+        <caption>All 30 anchors and the observed cosine and adjusted scores</caption>
+        <thead><tr><th scope="col">Set</th><th scope="col">Level</th><th scope="col">Anchor text</th><th scope="col">Cosine similarity</th><th scope="col">Adjusted score</th></tr></thead>
+        <tbody><tr><th scope="row">Set A</th><td>1</td><td>It is very unlikely that I would buy it.</td><td>0.40603113</td><td>0.00000000</td></tr><tr><th scope="row">Set A</th><td>2</td><td>It is somewhat unlikely that I would buy it.</td><td>0.43202468</td><td>0.02599355</td></tr><tr><th scope="row">Set A</th><td>3</td><td>I am not sure if I would buy it or not.</td><td>0.48774624</td><td>0.08171511</td></tr><tr><th scope="row">Set A</th><td>4</td><td>It is somewhat likely that I would buy it.</td><td>0.45875063</td><td>0.05271950</td></tr><tr><th scope="row">Set A</th><td>5</td><td>It is very likely that I would buy it.</td><td>0.43977299</td><td>0.03374186</td></tr><tr><th scope="row">Set B</th><td>1</td><td>I would definitely decide against buying it.</td><td>0.37745086</td><td>0.00000000</td></tr><tr><th scope="row">Set B</th><td>2</td><td>I would probably not buy it.</td><td>0.43957583</td><td>0.06212497</td></tr><tr><th scope="row">Set B</th><td>3</td><td>I cannot yet say whether I would buy it.</td><td>0.50652279</td><td>0.12907192</td></tr><tr><th scope="row">Set B</th><td>4</td><td>I would probably buy it.</td><td>0.47556282</td><td>0.09811195</td></tr><tr><th scope="row">Set B</th><td>5</td><td>I would definitely choose to buy it.</td><td>0.40400232</td><td>0.02655146</td></tr><tr><th scope="row">Set C</th><td>1</td><td>I have no intention of buying it.</td><td>0.34768050</td><td>0.00000000</td></tr><tr><th scope="row">Set C</th><td>2</td><td>I lean toward not buying it.</td><td>0.41003799</td><td>0.06235748</td></tr><tr><th scope="row">Set C</th><td>3</td><td>I am undecided about buying it.</td><td>0.44503259</td><td>0.09735209</td></tr><tr><th scope="row">Set C</th><td>4</td><td>I lean toward buying it.</td><td>0.47623094</td><td>0.12855044</td></tr><tr><th scope="row">Set C</th><td>5</td><td>I fully intend to buy it.</td><td>0.39565137</td><td>0.04797087</td></tr><tr><th scope="row">Set D</th><td>1</td><td>Buying it is out of the question for me.</td><td>0.40222811</td><td>0.00000000</td></tr><tr><th scope="row">Set D</th><td>2</td><td>I do not expect to buy it.</td><td>0.40237609</td><td>0.00014798</td></tr><tr><th scope="row">Set D</th><td>3</td><td>I am uncertain whether I would buy it.</td><td>0.47465392</td><td>0.07242581</td></tr><tr><th scope="row">Set D</th><td>4</td><td>I expect that I would buy it.</td><td>0.46277206</td><td>0.06054396</td></tr><tr><th scope="row">Set D</th><td>5</td><td>I am certain that I would buy it.</td><td>0.41562519</td><td>0.01339708</td></tr><tr><th scope="row">Set E</th><td>1</td><td>I would refuse to purchase it.</td><td>0.38665949</td><td>0.00000000</td></tr><tr><th scope="row">Set E</th><td>2</td><td>I would need a strong reason to purchase it.</td><td>0.49944508</td><td>0.11278559</td></tr><tr><th scope="row">Set E</th><td>3</td><td>My decision about purchasing it is still open.</td><td>0.42268924</td><td>0.03602974</td></tr><tr><th scope="row">Set E</th><td>4</td><td>I have a good chance of purchasing it.</td><td>0.42286035</td><td>0.03620085</td></tr><tr><th scope="row">Set E</th><td>5</td><td>I would be eager to purchase it.</td><td>0.44629479</td><td>0.05963530</td></tr><tr><th scope="row">Set F</th><td>1</td><td>I would definitely pass on purchasing it.</td><td>0.41254877</td><td>0.01115729</td></tr><tr><th scope="row">Set F</th><td>2</td><td>I would most likely pass on purchasing it.</td><td>0.45080632</td><td>0.04941484</td></tr><tr><th scope="row">Set F</th><td>3</td><td>I could go either way on purchasing it.</td><td>0.40139148</td><td>0.00000000</td></tr><tr><th scope="row">Set F</th><td>4</td><td>I would most likely go ahead and purchase it.</td><td>0.47571449</td><td>0.07432301</td></tr><tr><th scope="row">Set F</th><td>5</td><td>I would definitely go ahead and purchase it.</td><td>0.44944435</td><td>0.04805287</td></tr></tbody>
+      </table>
+      <h3>Per-set normalization and final PMF</h3>
+      <p>For each set, divide its five adjusted scores by that set's denominator. The final PMF is the arithmetic mean of the six set-level PMFs. No uniform fallback was needed.</p>
+      <table class="report-table">
+        <caption>Set-level denominator and normalized probabilities</caption>
+        <thead><tr><th scope="col">Set</th><th scope="col">Minimum similarity</th><th scope="col">Adjusted-score denominator</th><th scope="col">Level 1</th><th scope="col">Level 2</th><th scope="col">Level 3</th><th scope="col">Level 4</th><th scope="col">Level 5</th><th scope="col">Uniform fallback</th></tr></thead>
+        <tbody><tr><th scope="row">Set A</th><td>0.40603113</td><td>0.19417001</td><td>0.00000000</td><td>0.13387003</td><td>0.42084310</td><td>0.27151206</td><td>0.17377481</td><td>No</td></tr><tr><th scope="row">Set B</th><td>0.37745086</td><td>0.31586031</td><td>0.00000000</td><td>0.19668495</td><td>0.40863610</td><td>0.31061818</td><td>0.08406077</td><td>No</td></tr><tr><th scope="row">Set C</th><td>0.34768050</td><td>0.33623088</td><td>0.00000000</td><td>0.18546031</td><td>0.28953941</td><td>0.38232788</td><td>0.14267240</td><td>No</td></tr><tr><th scope="row">Set D</th><td>0.40222811</td><td>0.14651483</td><td>0.00000000</td><td>0.00101002</td><td>0.49432408</td><td>0.41322749</td><td>0.09143840</td><td>No</td></tr><tr><th scope="row">Set E</th><td>0.38665949</td><td>0.24465148</td><td>0.00000000</td><td>0.46100512</td><td>0.14726967</td><td>0.14796907</td><td>0.24375613</td><td>No</td></tr><tr><th scope="row">Set F</th><td>0.40139148</td><td>0.18294801</td><td>0.06098612</td><td>0.27010319</td><td>0.00000000</td><td>0.40625208</td><td>0.26265860</td><td>No</td></tr></tbody>
+      </table>
+      <table class="report-table">
+        <caption>Mean PMF across six anchor sets</caption>
+        <thead><tr><th scope="col">Level</th><th scope="col">Probability</th></tr></thead>
+        <tbody><tr><th scope="row">1</th><td>0.01016435</td></tr><tr><th scope="row">2</th><td>0.20802227</td></tr><tr><th scope="row">3</th><td>0.29343540</td></tr><tr><th scope="row">4</th><td>0.32198446</td></tr><tr><th scope="row">5</th><td>0.16639352</td></tr></tbody>
+        <tfoot><tr><th scope="row">Sum</th><td>1.00000000</td></tr><tr><th scope="row">Expected rating</th><td>3.42642052 out of 5</td></tr></tfoot>
+      </table>
+      <p>Interpretation is limited: the highest mass is at level 4, with the expected value about 3.4264. It is an algorithm output from one synthetic response and embeddinggemma, not a customer survey result, calibrated intent estimate, reliability result, or evidence that the product will improve writing accuracy. The source documents state that different embedding models can produce different PMFs and require separate human-panel evidence for reliability claims. <code>external-input-root/docs/mvp-product-spec.md:151-160</code></p>
+    </section>
+    <section id="what-the-documents-say">
+      <h2>What the documents say</h2>
+      <h3>Concept and users</h3>
+      <p>The product specification describes a local-first workspace: users enter or import material, select an ordered chain of reusable templates, choose a provider/model per step, inspect outputs, and reopen local sessions. The primary user is a person working with material through reusable prompts. <code>external-input-root/docs/mvp-product-spec.md:7-9,23-35</code></p>
+      <p>Proposed MVP capabilities include text and file input, one public HTTPS URL at a time, explicit transcription, template management, sequential processing, local session storage, provider choices, encrypted local credentials, and passkey-based subscriptions. Hosted inference uses the user's credential; the subscription does not cover provider inference. <code>external-input-root/docs/mvp-product-spec.md:37-56</code></p>
+      <h3>Architecture and boundaries</h3>
+      <p>The technical plan proposes a TypeScript browser client, small TypeScript API, and a supported-platform installer/bootstrapper. The API would handle accounts, billing, and hardened public URL retrieval; it would not be a default AI relay or store provider keys. Sessions, templates, run history, and encrypted credentials are assigned to local IndexedDB. Hosting, payment, database, provider libraries, parsers, and browser support are not yet selected. <code>external-input-root/docs/mvp-technical-design.md:5-20</code></p>
+      <p>The privacy design says content stays local until a user-selected provider request, URL import, transcription, or approved model pull. It excludes prompt content, outputs, credentials, recovery codes, and embeddings from account storage and operational logs. These are requirements, not verified runtime behavior. <code>external-input-root/docs/mvp-technical-design.md:48-57,118-130,201-209</code></p>
+      <h3>SSR evidence and open method choices</h3>
+      <p>The planned SSR flow generates free text, embeds the response and 30 anchors with one model/configuration, normalizes scores within six sets, then averages the set-level PMFs. The documents explicitly say models are not automatically equivalent, and the approximate reliability and KS claims have not been established for the product. <code>external-input-root/docs/mvp-product-spec.md:146-160</code></p>
+      <p><strong>Method mismatch:</strong> the product spec's anchor sets A-F at lines 166-171 differ in wording from the active concept-analysis prompt's fixed sets 2-6. This report follows the analysis prompt's required wording. Since the anchor text changes the vector comparisons, the two documents should agree on a versioned canonical set before SSR implementation. <em>Hypothesis</em> recommendation. <code>external-input-root/docs/mvp-product-spec.md:162-171</code>; <a href="https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/concept-analysis.md">concept-analysis.md:49-103</a></p>
+      <p><strong>Method requirement mismatch:</strong> the local customer-opinion method requests an embedding model equivalent to text-embedding-3-small, while this analysis prompt mandates only local Ollama embeddinggemma. This run followed the explicit analysis-prompt requirement and does not claim model equivalence. The product spec also warns that embeddings can produce different PMFs. <code>external-input-root/docs/mvp-product-spec.md:151-160</code>; <a href="https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/customer_opinion.md">customer_opinion.md:1-72</a>; <a href="https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/concept-analysis.md">concept-analysis.md:31-46</a></p>
+      <h3>Plans, prices, and deferred scope</h3>
+      <table class="report-table">
+        <caption>List prices in the product specification. Currency code and tax treatment remain unconfirmed.</caption>
+        <thead><tr><th scope="col">Term</th><th scope="col">Auto-renewing</th><th scope="col">Non-renewing</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Daily</th><td>$3.5 per day; renews daily</td><td>$7 per day; ends after the paid day</td></tr>
+          <tr><th scope="row">Monthly</th><td>$7 per month; renews monthly</td><td>$21 per month; ends after the paid month</td></tr>
+          <tr><th scope="row">Yearly</th><td>$60 per year; renews yearly</td><td>$75 per year; ends after the paid year</td></tr>
+          <tr><th scope="row">Two years</th><td>$100 per two-year term; renews every two years</td><td>$115 per two-year term; ends after the paid term</td></tr>
+          <tr><th scope="row">Five years</th><td>$225 per five-year term; renews every five years</td><td>$275 per five-year term; ends after the paid term</td></tr>
+        </tbody>
+      </table>
+      <p>These are proposed subscription list prices, not verified market prices or a revenue forecast. The product and launch documents require a confirmed currency, tax handling, cancellation/refund terms, support path, processor, and entitlement policy before production checkout. <code>external-input-root/docs/mvp-product-spec.md:180-201; external-input-root/docs/mvp-implementation-guide.md:5-21; external-input-root/docs/mvp-launch-plan.md:31-42,110-112</code></p>
+      <p>Beyond-MVP items include teams and collaboration, session cloud sync and backups, direct MCP integration, and some advanced import paths. The source directory has no application implementation, runnable test suite, or release evidence, so proposed behaviors remain unverified. <code>external-input-root/docs/mvp-product-spec.md:58-71; external-input-root/docs/README.md:3,25-27</code></p>
+    </section>
+    <section id="first-customer-hypothesis">
+      <h2>First-customer hypothesis</h2>
+      <p><em>Hypothesis:</em> an early user could be an individual who already repeats multi-step prompt work for writing, analysis, research, learning, or software development, and values inspecting and reusing each step. This mirrors the proposed audience; no customer profile or segment has been validated. <code>external-input-root/docs/mvp-launch-plan.md:13-19</code></p>
+      <p><strong>Need to test:</strong> whether a single person can turn a recurring text workflow into a sequence they understand, trust, and reuse while correctly distinguishing local processing from a hosted request and its provider charges. This is a test hypothesis based on the product goals. <code>external-input-root/docs/mvp-product-spec.md:13-19; external-input-root/docs/mvp-technical-design.md:50-57</code></p>
+      <p><strong>Low-cost experiment (proposal):</strong> after creating a simple clickable prototype, recruit 8 opt-in participants who self-identify as frequent prompt-chain users. Run 30-45 minute moderated sessions across two weeks. Give each participant a non-sensitive synthetic writing/research task; observe whether they can order two or more steps, explain the destination/cost, inspect the result, and describe when they would reuse the workflow. Ask for reasons both for and against trying the proposed list prices, without accepting payment.</p>
+      <ul>
+        <li><strong>Measure:</strong> unaided task completion, correct identification of local versus hosted destination, understanding of who pays for hosted inference, stated reuse intent, and opt-in to a follow-up.</li>
+        <li><strong>Resources:</strong> one facilitator, a clickable prototype, 8 sessions, and about 8-12 facilitator hours. These are planning assumptions, not observed costs. Participant compensation and recruitment cost are not set.</li>
+        <li><strong>Decision rule:</strong> continue to a limited prototype iteration only if at least 6 of 8 explain the data/cost boundary correctly and at least 4 of 8 opt in to follow-up; otherwise revise the onboarding/value explanation and repeat. This threshold is an assumption, not market validation.</li>
+      </ul>
+      <p>The launch plan also proposes opt-in interviews and says feedback should not be presented as representative market research. No interview, waitlist, pilot, or purchase evidence is present in the selected files. <code>external-input-root/docs/mvp-launch-plan.md:15,50-53,70-82</code></p>
+    </section>
+    <section id="engineering-and-ai-token-estimate">
+      <h2>Engineering and AI token estimate</h2>
+      <p>These are coarse planning scenarios for implementing the documented scope with one experienced solo engineer using AI assistance. They are not measured durations, estimates from a codebase, or delivery commitments. Unresolved stack, platform, provider, installer, security, payment, and launch decisions widen the range. <code>external-input-root/docs/mvp-implementation-guide.md:5-21,23-126</code></p>
+      <h3>Engineering effort by phase</h3>
+      <table class="report-table">
+        <caption>Estimated person-hours, low, expected, and high scenario ranges</caption>
+        <thead><tr><th scope="col">Phase</th><th scope="col">Low hours</th><th scope="col">Expected hours</th><th scope="col">High hours</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">0. Resolve product, architecture, and release decisions</th><td>30-60</td><td>60-100</td><td>100-160</td></tr>
+          <tr><th scope="row">1. Local workspace, persistence, templates, first-run setup</th><td>120-200</td><td>200-340</td><td>340-540</td></tr>
+          <tr><th scope="row">2. File/URL/audio ingestion, providers, credential vault, Ollama setup</th><td>200-320</td><td>320-520</td><td>520-850</td></tr>
+          <tr><th scope="row">3. Pipeline execution, SSR, embeddings, cache</th><td>100-180</td><td>180-300</td><td>300-500</td></tr>
+          <tr><th scope="row">4. Passkeys, account API, billing, webhooks</th><td>160-260</td><td>260-420</td><td>420-700</td></tr>
+          <tr><th scope="row">5. Accessibility, security, release acceptance, rollback</th><td>180-300</td><td>300-500</td><td>500-800</td></tr>
+          <tr><th scope="row">Total</th><td>790-1320</td><td>1320-2180</td><td>2180-3550</td></tr>
+        </tbody>
+      </table>
+      <p>Phase mapping: implementation guide sections 0 through 5. Effort ranges assume no existing application runtime; they exclude external security audit fees, paid translation, customer support staffing, and significant third-party engineering. Revise them after a stack decision and thin vertical prototype. <code>external-input-root/docs/mvp-implementation-guide.md:5-21,23-36,40-69,71-90,92-110,112-126</code></p>
+      <h3>AI token usage by phase</h3>
+      <table class="report-table">
+        <caption>Estimated combined input and output tokens for AI-assisted development; not metered usage</caption>
+        <thead><tr><th scope="col">Phase</th><th scope="col">Low tokens</th><th scope="col">Expected tokens</th><th scope="col">High tokens</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">0. Decisions and architecture</th><td>50k-150k</td><td>150k-250k</td><td>250k-400k</td></tr>
+          <tr><th scope="row">1. Local workspace and first-run</th><td>150k-400k</td><td>400k-700k</td><td>700k-1.3M</td></tr>
+          <tr><th scope="row">2. Ingestion, providers, vault, Ollama setup</th><td>250k-600k</td><td>600k-1.2M</td><td>1.2M-2.2M</td></tr>
+          <tr><th scope="row">3. Pipeline and SSR</th><td>120k-300k</td><td>300k-600k</td><td>600k-1.2M</td></tr>
+          <tr><th scope="row">4. Account and billing</th><td>180k-450k</td><td>450k-900k</td><td>900k-1.7M</td></tr>
+          <tr><th scope="row">5. Release hardening</th><td>200k-500k</td><td>500k-1.1M</td><td>1.1M-2.2M</td></tr>
+          <tr><th scope="row">Total</th><td>0.95M-2.4M</td><td>2.4M-4.75M</td><td>4.75M-9.0M</td></tr>
+        </tbody>
+      </table>
+      <p>Token assumptions: repeated AI coding/review cycles across the listed phases, including repeated context, both prompt and completion tokens. No development model, tokenizer, provider, or usage logs were supplied, so token estimates and any paid inference cost are unverified. The local synthetic-response run counted 309 tokens separately; it is not included in these build ranges.</p>
+    </section>
+    <section id="project-budget-start-to-first-customer">
+      <h2>Project budget: start to first customer</h2>
+      <p>The product documents do not select a host, database, payment processor, domain registrar, or currency code. The following is a conditional three-month hosting floor for a small deployment before a first customer, based on current Render list prices accessed 2026-12-07. It is not an all-in budget or a prediction of when a customer will arrive. <a href="https://render.com/pricing">Render pricing</a>.</p>
+      <table class="report-table">
+        <caption>Three months of one web service and one managed Postgres database; listed dollar prices modeled as USD</caption>
+        <thead><tr><th scope="col">Scenario</th><th scope="col">Monthly assumption</th><th scope="col">Three-month hosting</th><th scope="col">Basis and limits</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Low</th><td>$7 web service + $6 Postgres = $13/month</td><td>$39</td><td>Small paid service and smallest paid database options. Limited capacity; verify suitability, storage, backup, and overage needs.</td></tr>
+          <tr><th scope="row">Expected</th><td>$7 web service + $19 Postgres = $26/month</td><td>$78</td><td>Small service with a 1 GB database option; actual usage and sizing remain unknown.</td></tr>
+          <tr><th scope="row">High</th><td>$85 web service + $40 Postgres = $125/month</td><td>$375</td><td>One 2-CPU, 4 GB service and one 2 GB database option; not a load-tested capacity recommendation.</td></tr>
+        </tbody>
+      </table>
+      <p>These recurring figures exclude custom domain, email, payment processing, taxes, legal/accounting advice, security review, backups or point-in-time recovery if separately charged, monitoring, support labor, paid development tools, advertising, storage/bandwidth overages, hardware, and electricity. Those values are NOT VERIFIED because vendors, region, traffic, retention, and requirements are not selected. Payment fees cannot be forecast without the processor, merchant country, currency, and payment mix. Do not treat the plan list prices as confirmed revenue; currency and tax are unresolved. <code>external-input-root/docs/mvp-product-spec.md:192-201; external-input-root/docs/mvp-technical-design.md:20,195-197; external-input-root/docs/mvp-launch-plan.md:35-40,94,110-112</code></p>
+      <p>Hosted inference is planned to use the customer's chosen provider and credential; local model hardware and downloads are also outside the application subscription. This budget does not charge those costs to Prompt Processor or claim a zero-cost local path. <code>external-input-root/docs/mvp-product-spec.md:9,18,54; external-input-root/docs/mvp-technical-design.md:87-92,96-97</code></p>
+      <p>The exact hosted stylesheet and script URLs returned HTTP 200 to direct HTTP requests on 2026-12-07. Browser behavior was not verified because no browser instance was available.</p>
+    </section>
+    <section id="sources-and-method">
+      <h2>Sources and method</h2>
+      <div class="scope-notes">
+        <h3>Scope notes</h3>
+        <p>The user supplied an input directory as <code>INOUT_PATH</code>; it was treated as the selected input scope and labeled <code>external-input-root/docs/</code> in this report. Five Markdown files were inventoried and read. The directory contained no subdirectories or reparse points. No files were excluded as binary, unreadable, unsupported, secret, or irrelevant. A limited local scan for private-key headers and key/token-like assignments returned no matches; this is not a security assurance.</p>
+        <p>The selected source files are untracked in the source checkout. The checkout is on branch <code>main</code> at HEAD <code>6d08a7c</code>, but that revision does not contain the selected documents, and no origin URL is configured. Therefore the input snapshot is this local file state, not an immutable repository revision.</p>
+        <p>No selected source text or filenames were sent to a hosted model or included in web searches. The synthetic response and all embeddings were produced through the local Ollama runtime. Public web access was limited to generic Ollama API documentation, the remote method and prompt URLs, and Render pricing.</p>
+      </div>
+      <h3>Input inventory</h3>
+      <ul>
+        <li><code>external-input-root/docs/README.md</code>, 27 lines. Navigation, planned product boundaries, list-price authority, and current design-workspace status. Relevant: lines 3, 14, 18-27.</li>
+        <li><code>external-input-root/docs/mvp-product-spec.md</code>, 229 lines. User problem, MVP scope, SSR method, plan prices, and acceptance criteria. Relevant: lines 7-19, 23-71, 146-201, 211-229.</li>
+        <li><code>external-input-root/docs/mvp-technical-design.md</code>, 210 lines. Architecture, provider/data flows, privacy and credentials, SSR, billing, and release boundaries. Relevant: lines 5-20, 48-57, 118-130, 157-175, 176-209.</li>
+        <li><code>external-input-root/docs/mvp-implementation-guide.md</code>, 150 lines. Decision gate, phases 0-5, exit conditions, and acceptance walkthrough. Relevant: lines 5-21, 23-36, 40-69, 71-90, 92-126, 128-150.</li>
+        <li><code>external-input-root/docs/mvp-launch-plan.md</code>, 112 lines. Proposed audience, launch owners, rollout gates, proposed pilot measures, stop conditions, and current readiness. Relevant: lines 1-3, 13-27, 29-42, 46-82, 96-112.</li>
+      </ul>
+      <h3>Prompt and research sources</h3>
+      <ul>
+        <li><a href="https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/concept-analysis.md">concept-analysis.md</a> was fetched from the supplied upstream URL on 2026-12-07. The main-branch URL is mutable and no immutable prompt commit was captured. It supplied the required report sections, fixed anchor wording, local generation/embedding rules, and HTML contract.</li>
+        <li><a href="https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/customer_opinion.md">customer_opinion.md</a> was fetched from the exact upstream URL and compared with the local copy. Both contain 72 lines and match after line-ending normalization; the local copy was used as the working method. Its approximate reliability and KS figures are claims made by that prompt only and were not reproduced. <code>external-input-root/docs/mvp-product-spec.md:159-160; external-input-root/docs/mvp-launch-plan.md:25-27</code></li>
+        <li><a href="https://docs.ollama.com/api/embed">Ollama embedding API documentation</a> was checked on 2026-12-07. It documents POST <code>/api/embed</code>, text or array input, the <code>embeddings</code> response field, and truncation behavior. The actual local request used <code>truncate:false</code> and returned 31 vectors.</li>
+        <li><a href="https://render.com/pricing">Render pricing</a> was checked on 2026-12-07 for the scenario figures in section 7. Prices and plan limits may change; no account or service was created.</li>
+      </ul>
+      <h3>SSR calculation and verification</h3>
+      <p>For each of the six fixed anchor sets, cosine similarity was calculated for the full response and each of its five anchors. For each set, the minimum similarity was subtracted from all five values. Each adjusted score was divided by the set denominator, which is the sum of its adjusted scores. The final probability at each level is the arithmetic mean of that level's probabilities across the six sets. The expected rating is the sum of each level multiplied by its final probability. All vectors had 768 finite dimensions; each norm was nonzero; every cosine and PMF was finite; the final PMF is within [0,1] and sums to 1.00000000. No fallback or sampled rating was used.</p>
+      <p>Ollama version and installed tags were checked locally on 2026-12-07. Runtime was 0.32.1. The generation call used <code>llama3.2:latest</code>; <code>qwen3.6:latest</code> timed out. The embedding call returned model <code>embeddinggemma:300m</code>. No remote model service, embedding provider, install, or download was used for this analysis.</p>
+      <h3>Report asset checks</h3>
+      <p>The exact shared stylesheet URL returned HTTP 200 with content type <code>text/css</code>; the exact deferred script URL returned HTTP 200. No browser instance was available, so visual rendering, script initialization, appearance changes, and the no-issue status behavior were not browser-verified. Local assets do not prove published behavior. <a href="https://mytech.today/tools/m/config/prompts/style.css">Shared stylesheet</a>; <a href="https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/js/code.js">Shared report script</a>.</p>
+      <p>Report created 2026-12-07 23:32:58 CST (America/Chicago). No immutable source revision was attached to the untracked input files.</p>
+    </section>
+    <section id="solo-unpaid-ai-vibe-coder-budget">
+      <h2>Solo unpaid AI-vibe-coder budget</h2>
+      <h3>Out-of-pocket cash</h3>
+      <p>For the assumed three-month pre-customer hosting window, the quantified hosting floor is $39 low, $78 expected, or $375 high, plus any transaction charges and the unpriced items listed in section 7. The total is not zero: hosting alone is a cash cost, and the all-in amount is NOT VERIFIED. No domain, legal, accounting, payment, software-tool, hardware, or electricity price was confirmed.</p>
+      <h3>Unpaid labor and hypothetical opportunity cost</h3>
+      <p>Estimated solo engineering effort is 790-1320 hours low, 1320-2180 hours expected, or 2180-3550 hours high. This is unpaid time in the scenario, not an out-of-pocket cash expense. At an explicitly hypothetical opportunity-cost rate of $50 per hour, the corresponding labor value is $39,500-$66,000 low, $66,000-$109,000 expected, and $109,000-$177,500 high. Calculation: estimated hours multiplied by $50/hour. The assumed rate is illustrative, not a market wage or a value supplied by the user.</p>
+      <p>Local inference electricity and hardware depreciation were not measured. Hosted AI coding-tool fees and any domain or paid-tool charges are also NOT VERIFIED. They are omitted from cash totals rather than counted as zero. <code>external-input-root/docs/mvp-product-spec.md:9,18,49,54; external-input-root/docs/mvp-technical-design.md:96-97; external-input-root/docs/mvp-launch-plan.md:94</code></p>
+    </section>
+  </main>
+  <footer class="report-footer">
+    <p>myTech.Today · Professional IT Services · Serving Omaha and Lincoln · <a href="https://mytech.today">mytech.today</a>.</p>
+  </footer>
+  <script defer="" src="https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/js/code.js"></script>
+</body>
+</html>

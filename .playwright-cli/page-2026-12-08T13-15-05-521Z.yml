@@ -1,0 +1,736 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - paragraph [ref=e3]: "Generated 2026-12-07 23:10:33 (America/Chicago). Input scope: docs/ (five Markdown files). Repository branch: main. Revision: 6d08a7ca4dbc5df793ea451f20daaf4c3e812b03. Repository URL: not configured or verified."
+    - heading "Prompt Processor MVP concept analysis" [level=1] [ref=e4]
+    - generic [ref=e5]:
+      - paragraph [ref=e6]:
+        - strong [ref=e7]: "Analyzed project:"
+        - text: Prompt Processor, a local Git design workspace. The selected evidence scope was docs/. No repository URL is configured in the inspected checkout.
+      - paragraph [ref=e8]:
+        - strong [ref=e9]: "Project author or maintainer:"
+        - text: Not identified from available repository evidence. The visible Git commit author is not treated as proof of project authorship.
+      - paragraph [ref=e10]:
+        - strong [ref=e11]: "Report author:"
+        - text: Kyle Rode, using myTech.Today's prompt-refined report workflow.
+    - generic [ref=e12]:
+      - paragraph [ref=e13]: myTech.Today is a Midwestern technology company.
+      - generic [ref=e14]:
+        - region "Our Services" [ref=e15]:
+          - heading "Our Services" [level=2] [ref=e16]
+          - list [ref=e17]:
+            - listitem [ref=e18]: IT Consulting and Support
+            - listitem [ref=e19]: Custom PowerShell Automation and Scripting
+            - listitem [ref=e20]: Infrastructure Optimization and System Administration
+            - listitem [ref=e21]: Cloud Integration (Azure, AWS, GCS, Microsoft 365)
+            - listitem [ref=e22]: Network Design and Management
+            - listitem [ref=e23]: Cybersecurity and Compliance Solutions
+            - listitem [ref=e24]: Database Management and Custom Development
+            - listitem [ref=e25]: System Setup, Upgrades, and Troubleshooting
+            - listitem [ref=e26]: Virus and Spyware Removal
+            - listitem [ref=e27]: Hardware Procurement, Installation, and Configuration
+          - heading "Service Area" [level=3] [ref=e28]
+          - list [ref=e29]:
+            - listitem [ref=e30]: Omaha, NE
+            - listitem [ref=e31]: Lincoln, NE
+        - region "Why Choose myTech.Today?" [ref=e32]:
+          - heading "Why Choose myTech.Today?" [level=2] [ref=e33]
+          - list [ref=e34]:
+            - listitem [ref=e35]: 20+ years of IT consulting and software development experience
+            - listitem [ref=e36]: Personalized service to 190+ satisfied clients
+            - listitem [ref=e37]: 5-star review rating with consistent 24-hour solution delivery
+            - listitem [ref=e38]: Payment-upon-success terms available
+            - listitem [ref=e39]: Expertise in Windows automation, PowerShell scripting, and system optimization
+          - heading "Contact Information" [level=3] [ref=e40]
+          - list [ref=e41]:
+            - listitem [ref=e42]:
+              - link "sales@mytech.today" [ref=e43] [cursor=pointer]:
+                - /url: mailto:sales@mytech.today
+            - listitem [ref=e44]:
+              - link "support@mytech.today" [ref=e45] [cursor=pointer]:
+                - /url: mailto:support@mytech.today
+            - listitem [ref=e46]:
+              - link "mytech.today" [ref=e47] [cursor=pointer]:
+                - /url: https://mytech.today
+            - listitem [ref=e48]:
+              - link "@mytech-today-now" [ref=e49] [cursor=pointer]:
+                - /url: https://github.com/mytech-today-now
+            - listitem [ref=e50]:
+              - link "linkedin.com/in/kylerode" [ref=e51] [cursor=pointer]:
+                - /url: https://linkedin.com/in/kylerode
+    - group "Appearance preferences" [ref=e52]:
+      - generic [ref=e54]:
+        - generic [ref=e55]: Style
+        - combobox "Style" [disabled] [ref=e56]:
+          - option "Basic" [disabled] [selected]
+          - option "Minimal" [disabled]
+          - option "Full & complete style" [disabled]
+      - generic [ref=e57]:
+        - generic [ref=e58]: Color mode
+        - combobox "Color mode" [disabled] [ref=e59]:
+          - option "System" [disabled] [selected]
+          - option "Light" [disabled]
+          - option "Dark" [disabled]
+    - status [ref=e60]: JavaScript has not initialized appearance controls. A persistent message means the shared script did not complete initialization.
+    - status [ref=e61]: JavaScript has not initialized issue progress controls. A persistent message means the shared script did not complete initialization.
+    - navigation "Contents" [ref=e62]:
+      - heading "Contents" [level=2] [ref=e63]
+      - list [ref=e64]:
+        - listitem [ref=e65]:
+          - link "Summary" [ref=e66] [cursor=pointer]:
+            - /url: "#summary"
+        - listitem [ref=e67]:
+          - link "Synthetic persona and response" [ref=e68] [cursor=pointer]:
+            - /url: "#synthetic-persona-and-response"
+        - listitem [ref=e69]:
+          - link "Local embedding rating" [ref=e70] [cursor=pointer]:
+            - /url: "#local-embedding-rating"
+        - listitem [ref=e71]:
+          - link "What the documents say" [ref=e72] [cursor=pointer]:
+            - /url: "#what-the-documents-say"
+        - listitem [ref=e73]:
+          - link "First-customer hypothesis" [ref=e74] [cursor=pointer]:
+            - /url: "#first-customer-hypothesis"
+        - listitem [ref=e75]:
+          - link "Engineering and AI token estimate" [ref=e76] [cursor=pointer]:
+            - /url: "#engineering-and-ai-token-estimate"
+        - listitem [ref=e77]:
+          - 'link "Project budget: start to first customer" [ref=e78] [cursor=pointer]':
+            - /url: "#project-budget-start-to-first-customer"
+        - listitem [ref=e79]:
+          - link "Sources and method" [ref=e80] [cursor=pointer]:
+            - /url: "#sources-and-method"
+        - listitem [ref=e81]:
+          - link "Solo unpaid AI-vibe-coder budget" [ref=e82] [cursor=pointer]:
+            - /url: "#solo-unpaid-ai-vibe-coder-budget"
+  - main [ref=e83]:
+    - generic [ref=e84]:
+      - heading "Summary" [level=2] [ref=e85]
+      - paragraph [ref=e86]: Prompt Processor is a proposed local-first workbench for turning source material into repeatable, ordered prompt workflows. The strongest product value in the documents is the combination of reusable prompt chains, inspectable step results, and local session and template storage, with the user choosing whether a model runs locally or through a hosted provider. Those are documented goals, not implemented capabilities. docs/mvp-product-spec.md:7-18, 28-55; docs/mvp-technical-design.md:7-20
+      - paragraph [ref=e87]: The strongest current concern is delivery and trust readiness. The repository describes a design workspace with no application implementation or release evidence. Framework, hosting, database, provider selection, subscription price, plan terms, staffing, support ownership, and launch timing are still unresolved. A first customer cannot yet verify the product workflow or its cost and privacy disclosures against a running release. docs/README.md:3, 24-26; docs/mvp-implementation-guide.md:5-21; docs/mvp-launch-plan.md:3, 29-42, 110-112
+      - paragraph [ref=e88]: The one local synthetic response below raises release readiness and price uncertainty. Its embedding-derived rating is one model output, not customer demand, a human rating, a calibrated probability, or evidence for the proposed human-reliability claims. The source documents also use a different wording for several SSR anchors than the fixed anchor set required for this report. docs/mvp-product-spec.md:143-174; docs/mvp-technical-design.md:157-174
+      - complementary [ref=e89]:
+        - heading "Scope notes and limitations" [level=3] [ref=e90]
+        - list [ref=e91]:
+          - listitem [ref=e92]: The user supplied INOUT_PATH as the local docs/ directory. The attached analysis template requires INPUT_PATH, so docs/ was treated as that selected input. No other concept directory was substituted or traversed.
+          - listitem [ref=e93]: The input inventory contained five ordinary Markdown documents. All five were read. No binary or unsupported file was present in the observed inventory. The report does not reproduce private absolute paths.
+          - listitem [ref=e94]: The checkout had pre-existing modified and untracked work. It was preserved. This task created only the new report.
+          - listitem [ref=e95]: The local customer_opinion.md and pre-mortem-with-prompts.md files were not present. The supplied analysis template provided the report-specific HTML and asset contract. The upstream customer-opinion method was fetched for method status; its performance claims were not treated as validated results.
+          - listitem [ref=e96]: Local Ollama calls for one generation and one 31-input embedding batch succeeded. Browser rendering, hosted stylesheet and script availability or behavior, provider connections, payment flows, deployment, security review, and human-panel validation were not checked.
+          - listitem [ref=e97]: The hours and wage-equivalent figures are an explicitly labeled planning hypothesis, not source-provided estimates, a quote, or a delivery commitment. The full cash budget and development-token forecast cannot be computed from the available decisions.
+    - generic [ref=e98]:
+      - heading "Synthetic persona and response" [level=2] [ref=e99]
+      - heading "Persona boundaries" [level=3] [ref=e100]
+      - paragraph [ref=e101]: The concept documents describe a proposed audience of people who regularly use prompts for writing, analysis, research, learning, or software development and want to save repeatable prompt chains. That is a targeting hypothesis in the launch plan, not an observed segment. No age, gender, income, location, or other personal trait was supplied or needed, so none is assigned here. docs/mvp-launch-plan.md:13-19
+      - paragraph [ref=e102]: For this one synthetic sample, the viewpoint is limited to an unnamed individual who considers recurring prompt use and is sensitive to the missing subscription price and terms. It does not represent a real person or a recruited respondent.
+      - heading "Free-text response" [level=3] [ref=e103]
+      - blockquote [ref=e104]:
+        - paragraph [ref=e105]: I'm skeptical about purchasing Prompt Processor due to its lack of release evidence and pricing uncertainty, which raises concerns about potential cost and compatibility issues with my existing infrastructure.
+      - paragraph [ref=e106]: The response raises release readiness and price uncertainty, both consistent with the documents. Its compatibility concern is an unsupported synthetic concern, not a repository finding or a known customer objection. It supplies no concrete budget, provider choice, demographic detail, or purchase commitment. docs/mvp-product-spec.md:9, 179-186; docs/mvp-implementation-guide.md:9-19; docs/mvp-launch-plan.md:35-42
+      - paragraph [ref=e107]:
+        - strong [ref=e108]: "Generation record:"
+        - text: One response was generated locally with Ollama 0.32.1 using llama3.2:latest at temperature 0.5. The local API response reported 207 prompt-evaluation tokens and 33 generated tokens. This is one synthetic sample; no second response or stability analysis was run.
+    - generic [ref=e109]:
+      - heading "Local embedding rating" [level=2] [ref=e110]
+      - paragraph [ref=e111]:
+        - text: The response and all 30 anchor statements were embedded locally using Ollama's installed embeddinggemma:300m model tag. The model list reported ID 85462619ee72. The local runtime was version 0.32.1. A preflight call returned one 768-dimensional finite vector with nonzero norm. The rating call used POST /api/embed with one input array of 31 strings, truncate=false, no dimensions override, and no additional embedding options. The returned fields were model, embeddings, total_duration, load_duration, and prompt_eval_count. The response contained 31 vectors, each 768 dimensions, all finite and with nonzero norms. The API reported prompt_eval_count=353 for this batch. The API request and response fields were checked against the
+        - link "Ollama embedding API documentation" [ref=e112] [cursor=pointer]:
+          - /url: https://docs.ollama.com/api/embed
+        - text: ", accessed 2026-12-07."
+      - paragraph [ref=e113]: For each set, cosine similarity was calculated from the response vector and five anchor vectors. The minimum similarity was subtracted from each value; adjusted scores were divided by that set's sum. Each set PMF sums to 1 within 1e-10 tolerance. The final PMF is the arithmetic mean of the six set PMFs and sums to 1 within 1e-10 tolerance. Similarities were finite and within the cosine range, allowing 1e-9 floating-point tolerance. No zero-denominator fallback was needed. Values below are shown to nine decimal places; final probabilities and the expected rating were calculated from the unrounded values.
+      - paragraph [ref=e114]: The wording below is the fixed anchor wording from the supplied analysis template. The product specification also defines six sets, but its rows B through F use different statements. This report follows the fixed wording required by the invocation template; the product should version and reconcile its anchor text before implementation. docs/mvp-product-spec.md:159-172; docs/mvp-technical-design.md:157-174
+      - heading "Anchor set 1" [level=3] [ref=e115]
+      - paragraph [ref=e116]: "Minimum similarity: 0.408677230. Sum of adjusted scores, the normalization denominator: 0.251627485."
+      - table "Set 1 cosine similarities and normalized probabilities" [ref=e117]:
+        - caption [ref=e118]: Set 1 cosine similarities and normalized probabilities
+        - rowgroup [ref=e119]:
+          - row [ref=e120]:
+            - columnheader "Level" [ref=e121]
+            - columnheader "Anchor statement" [ref=e122]
+            - columnheader "Cosine similarity" [ref=e123]
+            - columnheader "Adjusted score" [ref=e124]
+            - columnheader "Set probability" [ref=e125]
+        - rowgroup [ref=e126]:
+          - row [ref=e127]:
+            - rowheader "1" [ref=e128]
+            - cell "It is very unlikely that I would buy it." [ref=e129]
+            - cell "0.473783016" [ref=e130]
+            - cell "0.065105785" [ref=e131]
+            - cell "0.258738767" [ref=e132]
+          - row [ref=e133]:
+            - rowheader "2" [ref=e134]
+            - cell "It is somewhat unlikely that I would buy it." [ref=e135]
+            - cell "0.478363411" [ref=e136]
+            - cell "0.069686181" [ref=e137]
+            - cell "0.276941848" [ref=e138]
+          - row [ref=e139]:
+            - rowheader "3" [ref=e140]
+            - cell "I am not sure if I would buy it or not." [ref=e141]
+            - cell "0.507343748" [ref=e142]
+            - cell "0.098666517" [ref=e143]
+            - cell "0.392113435" [ref=e144]
+          - row [ref=e145]:
+            - rowheader "4" [ref=e146]
+            - cell "It is somewhat likely that I would buy it." [ref=e147]
+            - cell "0.426846232" [ref=e148]
+            - cell "0.018169002" [ref=e149]
+            - cell "0.072205951" [ref=e150]
+          - row [ref=e151]:
+            - rowheader "5" [ref=e152]
+            - cell "It is very likely that I would buy it." [ref=e153]
+            - cell "0.408677230" [ref=e154]
+            - cell "0.000000000" [ref=e155]
+            - cell "0.000000000" [ref=e156]
+      - heading "Anchor set 2" [level=3] [ref=e157]
+      - paragraph [ref=e158]: "Minimum similarity: 0.352140296. Sum of adjusted scores, the normalization denominator: 0.486377058."
+      - table "Set 2 cosine similarities and normalized probabilities" [ref=e159]:
+        - caption [ref=e160]: Set 2 cosine similarities and normalized probabilities
+        - rowgroup [ref=e161]:
+          - row [ref=e162]:
+            - columnheader "Level" [ref=e163]
+            - columnheader "Anchor statement" [ref=e164]
+            - columnheader "Cosine similarity" [ref=e165]
+            - columnheader "Adjusted score" [ref=e166]
+            - columnheader "Set probability" [ref=e167]
+        - rowgroup [ref=e168]:
+          - row [ref=e169]:
+            - rowheader "1" [ref=e170]
+            - cell "I would definitely decide against buying it." [ref=e171]
+            - cell "0.451362535" [ref=e172]
+            - cell "0.099222240" [ref=e173]
+            - cell "0.204002714" [ref=e174]
+          - row [ref=e175]:
+            - rowheader "2" [ref=e176]
+            - cell "I would probably not buy it." [ref=e177]
+            - cell "0.535288408" [ref=e178]
+            - cell "0.183148113" [ref=e179]
+            - cell "0.376555822" [ref=e180]
+          - row [ref=e181]:
+            - rowheader "3" [ref=e182]
+            - cell "I cannot yet say whether I would buy it." [ref=e183]
+            - cell "0.492497072" [ref=e184]
+            - cell "0.140356776" [ref=e185]
+            - cell "0.288576062" [ref=e186]
+          - row [ref=e187]:
+            - rowheader "4" [ref=e188]
+            - cell "I would probably buy it." [ref=e189]
+            - cell "0.415790225" [ref=e190]
+            - cell "0.063649929" [ref=e191]
+            - cell "0.130865402" [ref=e192]
+          - row [ref=e193]:
+            - rowheader "5" [ref=e194]
+            - cell "I would definitely choose to buy it." [ref=e195]
+            - cell "0.352140296" [ref=e196]
+            - cell "0.000000000" [ref=e197]
+            - cell "0.000000000" [ref=e198]
+      - heading "Anchor set 3" [level=3] [ref=e199]
+      - paragraph [ref=e200]: "Minimum similarity: 0.386141100. Sum of adjusted scores, the normalization denominator: 0.474678395."
+      - table "Set 3 cosine similarities and normalized probabilities" [ref=e201]:
+        - caption [ref=e202]: Set 3 cosine similarities and normalized probabilities
+        - rowgroup [ref=e203]:
+          - row [ref=e204]:
+            - columnheader "Level" [ref=e205]
+            - columnheader "Anchor statement" [ref=e206]
+            - columnheader "Cosine similarity" [ref=e207]
+            - columnheader "Adjusted score" [ref=e208]
+            - columnheader "Set probability" [ref=e209]
+        - rowgroup [ref=e210]:
+          - row [ref=e211]:
+            - rowheader "1" [ref=e212]
+            - cell "I have no intention of buying it." [ref=e213]
+            - cell "0.486841892" [ref=e214]
+            - cell "0.100700792" [ref=e215]
+            - cell "0.212145304" [ref=e216]
+          - row [ref=e217]:
+            - rowheader "2" [ref=e218]
+            - cell "I lean toward not buying it." [ref=e219]
+            - cell "0.535983586" [ref=e220]
+            - cell "0.149842487" [ref=e221]
+            - cell "0.315671597" [ref=e222]
+          - row [ref=e223]:
+            - rowheader "3" [ref=e224]
+            - cell "I am undecided about buying it." [ref=e225]
+            - cell "0.514993576" [ref=e226]
+            - cell "0.128852476" [ref=e227]
+            - cell "0.271452162" [ref=e228]
+          - row [ref=e229]:
+            - rowheader "4" [ref=e230]
+            - cell "I lean toward buying it." [ref=e231]
+            - cell "0.481423739" [ref=e232]
+            - cell "0.095282639" [ref=e233]
+            - cell "0.200730938" [ref=e234]
+          - row [ref=e235]:
+            - rowheader "5" [ref=e236]
+            - cell "I fully intend to buy it." [ref=e237]
+            - cell "0.386141100" [ref=e238]
+            - cell "0.000000000" [ref=e239]
+            - cell "0.000000000" [ref=e240]
+      - heading "Anchor set 4" [level=3] [ref=e241]
+      - paragraph [ref=e242]: "Minimum similarity: 0.368412916. Sum of adjusted scores, the normalization denominator: 0.435113635."
+      - table "Set 4 cosine similarities and normalized probabilities" [ref=e243]:
+        - caption [ref=e244]: Set 4 cosine similarities and normalized probabilities
+        - rowgroup [ref=e245]:
+          - row [ref=e246]:
+            - columnheader "Level" [ref=e247]
+            - columnheader "Anchor statement" [ref=e248]
+            - columnheader "Cosine similarity" [ref=e249]
+            - columnheader "Adjusted score" [ref=e250]
+            - columnheader "Set probability" [ref=e251]
+        - rowgroup [ref=e252]:
+          - row [ref=e253]:
+            - rowheader "1" [ref=e254]
+            - cell "Buying it is out of the question for me." [ref=e255]
+            - cell "0.541770835" [ref=e256]
+            - cell "0.173357919" [ref=e257]
+            - cell "0.398419872" [ref=e258]
+          - row [ref=e259]:
+            - rowheader "2" [ref=e260]
+            - cell "I do not expect to buy it." [ref=e261]
+            - cell "0.458941914" [ref=e262]
+            - cell "0.090528997" [ref=e263]
+            - cell "0.208058287" [ref=e264]
+          - row [ref=e265]:
+            - rowheader "3" [ref=e266]
+            - cell "I am uncertain whether I would buy it." [ref=e267]
+            - cell "0.539498850" [ref=e268]
+            - cell "0.171085933" [ref=e269]
+            - cell "0.393198281" [ref=e270]
+          - row [ref=e271]:
+            - rowheader "4" [ref=e272]
+            - cell "I expect that I would buy it." [ref=e273]
+            - cell "0.368412916" [ref=e274]
+            - cell "0.000000000" [ref=e275]
+            - cell "0.000000000" [ref=e276]
+          - row [ref=e277]:
+            - rowheader "5" [ref=e278]
+            - cell "I am certain that I would buy it." [ref=e279]
+            - cell "0.368553702" [ref=e280]
+            - cell "0.000140786" [ref=e281]
+            - cell "0.000323561" [ref=e282]
+      - heading "Anchor set 5" [level=3] [ref=e283]
+      - paragraph [ref=e284]: "Minimum similarity: 0.384900975. Sum of adjusted scores, the normalization denominator: 0.376028679."
+      - table "Set 5 cosine similarities and normalized probabilities" [ref=e285]:
+        - caption [ref=e286]: Set 5 cosine similarities and normalized probabilities
+        - rowgroup [ref=e287]:
+          - row [ref=e288]:
+            - columnheader "Level" [ref=e289]
+            - columnheader "Anchor statement" [ref=e290]
+            - columnheader "Cosine similarity" [ref=e291]
+            - columnheader "Adjusted score" [ref=e292]
+            - columnheader "Set probability" [ref=e293]
+        - rowgroup [ref=e294]:
+          - row [ref=e295]:
+            - rowheader "1" [ref=e296]
+            - cell "I would refuse to purchase it." [ref=e297]
+            - cell "0.476985419" [ref=e298]
+            - cell "0.092084445" [ref=e299]
+            - cell "0.244886759" [ref=e300]
+          - row [ref=e301]:
+            - rowheader "2" [ref=e302]
+            - cell "I would need a strong reason to purchase it." [ref=e303]
+            - cell "0.506229446" [ref=e304]
+            - cell "0.121328471" [ref=e305]
+            - cell "0.322657493" [ref=e306]
+          - row [ref=e307]:
+            - rowheader "3" [ref=e308]
+            - cell "My decision about purchasing it is still open." [ref=e309]
+            - cell "0.509843183" [ref=e310]
+            - cell "0.124942209" [ref=e311]
+            - cell "0.332267764" [ref=e312]
+          - row [ref=e313]:
+            - rowheader "4" [ref=e314]
+            - cell "I have a good chance of purchasing it." [ref=e315]
+            - cell "0.422574530" [ref=e316]
+            - cell "0.037673555" [ref=e317]
+            - cell "0.100187984" [ref=e318]
+          - row [ref=e319]:
+            - rowheader "5" [ref=e320]
+            - cell "I would be eager to purchase it." [ref=e321]
+            - cell "0.384900975" [ref=e322]
+            - cell "0.000000000" [ref=e323]
+            - cell "0.000000000" [ref=e324]
+      - heading "Anchor set 6" [level=3] [ref=e325]
+      - paragraph [ref=e326]: "Minimum similarity: 0.408406567. Sum of adjusted scores, the normalization denominator: 0.246590854."
+      - table "Set 6 cosine similarities and normalized probabilities" [ref=e327]:
+        - caption [ref=e328]: Set 6 cosine similarities and normalized probabilities
+        - rowgroup [ref=e329]:
+          - row [ref=e330]:
+            - columnheader "Level" [ref=e331]
+            - columnheader "Anchor statement" [ref=e332]
+            - columnheader "Cosine similarity" [ref=e333]
+            - columnheader "Adjusted score" [ref=e334]
+            - columnheader "Set probability" [ref=e335]
+        - rowgroup [ref=e336]:
+          - row [ref=e337]:
+            - rowheader "1" [ref=e338]
+            - cell "I would definitely pass on purchasing it." [ref=e339]
+            - cell "0.491171584" [ref=e340]
+            - cell "0.082765017" [ref=e341]
+            - cell "0.335637011" [ref=e342]
+          - row [ref=e343]:
+            - rowheader "2" [ref=e344]
+            - cell "I would most likely pass on purchasing it." [ref=e345]
+            - cell "0.510356457" [ref=e346]
+            - cell "0.101949890" [ref=e347]
+            - cell "0.413437435" [ref=e348]
+          - row [ref=e349]:
+            - rowheader "3" [ref=e350]
+            - cell "I could go either way on purchasing it." [ref=e351]
+            - cell "0.435973331" [ref=e352]
+            - cell "0.027566764" [ref=e353]
+            - cell "0.111791510" [ref=e354]
+          - row [ref=e355]:
+            - rowheader "4" [ref=e356]
+            - cell "I would most likely go ahead and purchase it." [ref=e357]
+            - cell "0.442715750" [ref=e358]
+            - cell "0.034309183" [ref=e359]
+            - cell "0.139134044" [ref=e360]
+          - row [ref=e361]:
+            - rowheader "5" [ref=e362]
+            - cell "I would definitely go ahead and purchase it." [ref=e363]
+            - cell "0.408406567" [ref=e364]
+            - cell "0.000000000" [ref=e365]
+            - cell "0.000000000" [ref=e366]
+      - heading "Final mean probability mass function" [level=3] [ref=e367]
+      - table "Arithmetic mean across the six anchor-set PMFs" [ref=e368]:
+        - caption [ref=e369]: Arithmetic mean across the six anchor-set PMFs
+        - rowgroup [ref=e370]:
+          - row [ref=e371]:
+            - columnheader "Rating level" [ref=e372]
+            - columnheader "Probability" [ref=e373]
+        - rowgroup [ref=e374]:
+          - row [ref=e375]:
+            - rowheader "1" [ref=e376]
+            - cell "0.275638404 (27.5638404%)" [ref=e377]
+          - row [ref=e378]:
+            - rowheader "2" [ref=e379]
+            - cell "0.318887080 (31.8887080%)" [ref=e380]
+          - row [ref=e381]:
+            - rowheader "3" [ref=e382]
+            - cell "0.298233202 (29.8233202%)" [ref=e383]
+          - row [ref=e384]:
+            - rowheader "4" [ref=e385]
+            - cell "0.107187386 (10.7187386%)" [ref=e386]
+          - row [ref=e387]:
+            - rowheader "5" [ref=e388]
+            - cell "0.000053927 (0.0053927%)" [ref=e389]
+        - rowgroup [ref=e390]:
+          - row [ref=e391]:
+            - rowheader "Sum" [ref=e392]
+            - cell "1.000000000000 within numeric tolerance" [ref=e393]
+      - paragraph [ref=e394]:
+        - strong [ref=e395]: "Expected rating:"
+        - text: 2.237131351 out of 5, calculated from unrounded probabilities. This is an embedding-derived expected value for one synthetic response, not an observed human rating. The prompt's approximate 90 percent test-retest and KS-above-0.85 statements are claims in the upstream method, not results reproduced or independently validated here. docs/mvp-technical-design.md:174;
+        - link "upstream customer_opinion.md" [ref=e396] [cursor=pointer]:
+          - /url: https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/customer_opinion.md
+        - text: .
+    - generic [ref=e397]:
+      - heading "What the documents say" [level=2] [ref=e398]
+      - table "Evidence-grounded product reading" [ref=e399]:
+        - caption [ref=e400]: Evidence-grounded product reading
+        - rowgroup [ref=e401]:
+          - row [ref=e402]:
+            - columnheader "Topic" [ref=e403]
+            - columnheader "Documented position" [ref=e404]
+            - columnheader "Evidence and limit" [ref=e405]
+        - rowgroup [ref=e406]:
+          - row [ref=e407]:
+            - rowheader "Product value" [ref=e408]
+            - cell "Users build ordered chains of reusable prompts, run them over typed or imported material, inspect and edit results, and save sessions locally." [ref=e409]
+            - cell "docs/mvp-product-spec.md:7-18, 28-55. These are proposed behaviors; no application exists in this checkout." [ref=e410]
+          - row [ref=e411]:
+            - rowheader "Data and provider boundary" [ref=e412]
+            - cell "Sessions, templates, source text, outputs, and credentials remain on-device by default. Hosted requests use the user's selected provider credential; subscription fees do not cover those inference charges." [ref=e413]
+            - cell "docs/README.md:16-22; docs/mvp-technical-design.md:50-57, 87-92, 193-197. No network behavior was verified because there is no application runtime." [ref=e414]
+          - row [ref=e415]:
+            - rowheader "MVP breadth" [ref=e416]
+            - cell "The proposed scope includes local file parsing, one public URL at a time, optional audio transcription, templates, ordered processing, six named hosted provider options plus Ollama, SSR, local sessions, passkeys, subscriptions, hosted billing, and account deletion." [ref=e417]
+            - cell "docs/mvp-product-spec.md:36-55, 127-155, 174-186; docs/mvp-technical-design.md:11-20, 132-155, 176-197. Framework, hosting, database, supported browser set, provider subset, and payment service remain undecided." [ref=e418]
+          - row [ref=e419]:
+            - rowheader "Security and recovery" [ref=e420]
+            - cell "The design calls for an encrypted local credential vault, explicit consent and route visibility, strict import validation, SSRF protections for URL retrieval, idempotent billing webhooks, and recovery paths." [ref=e421]
+            - cell "docs/mvp-technical-design.md:114-147, 191-206; docs/mvp-implementation-guide.md:113-125. These are requirements, not verified controls." [ref=e422]
+          - row [ref=e423]:
+            - rowheader "SSR limits and anchor drift" [ref=e424]
+            - cell "SSR is explicitly model-generated and not evidence of human reliability. The product spec's six A-F rows differ from the fixed anchor wording used for this report. Different wording or embedding models can change the PMF." [ref=e425]
+            - cell "docs/mvp-product-spec.md:143-174; docs/mvp-technical-design.md:157-174. No calibration study or human panel results were supplied." [ref=e426]
+          - row [ref=e427]:
+            - rowheader "Commercial and launch readiness" [ref=e428]
+            - cell "Pricing, terms, named owners, support capacity, privacy and retention policies, compatible platform matrix, and launch date are not established. The launch plan is proposed and unexecuted." [ref=e429]
+            - cell "docs/mvp-implementation-guide.md:9-21; docs/mvp-launch-plan.md:3, 29-42, 57-68, 110-112." [ref=e430]
+          - row [ref=e431]:
+            - rowheader "Deferred scope" [ref=e432]
+            - cell "Cross-device sync, social or team features, cloud templates, public template catalogs, MCP as a direct provider adapter, and shared provider keys are outside the MVP." [ref=e433]
+            - cell "docs/mvp-product-spec.md:57-70." [ref=e434]
+      - paragraph [ref=e435]: "The documents are internally aligned on local-first storage and user-controlled hosted-provider costs, but a material SSR implementation choice remains open: the report's fixed anchors and the product specification's distinct wording must be reconciled and assigned stable versions. docs/mvp-product-spec.md:159-172; docs/mvp-technical-design.md:157-174"
+    - generic [ref=e436]:
+      - heading "First-customer hypothesis" [level=2] [ref=e437]
+      - paragraph [ref=e438]:
+        - strong [ref=e439]: "Hypothesis:"
+        - text: The best first pilot participant is an individual who already repeats multi-step prompt workflows in writing, analysis, research, learning, or software development, and who is willing to compare the local setup with an explicitly chosen hosted provider. The documents describe this audience but provide no interviews, sign-ups, purchase history, market sizing, or willingness-to-pay evidence. docs/mvp-launch-plan.md:13-27, 70-82, 110-112
+      - paragraph [ref=e440]: The product's clearest testable value proposition is reducing repeated setup and making prompt chains inspectable and reusable while leaving sessions on the user's device. The likely adoption barrier is the combination of an unimplemented product, setup complexity, unknown subscription terms, and separate provider or local-model costs. This barrier is a hypothesis inferred from the proposed workflow and the single synthetic response, not measured demand. docs/mvp-product-spec.md:7-18, 40-55, 78-87, 179-186; docs/mvp-launch-plan.md:21-27
+      - heading "Proposed discovery experiment" [level=3] [ref=e441]
+      - list [ref=e442]:
+        - listitem [ref=e443]:
+          - strong [ref=e444]: "Path and cohort:"
+          - text: After a release candidate is ready, invite five opt-in people who currently repeat prompt workflows. The recruitment channel is not selected; identify a suitable, consent-based direct outreach or community route first.
+        - listitem [ref=e445]:
+          - strong [ref=e446]: "Duration:"
+          - text: One to two weeks, matching the launch plan's proposed closed-pilot window. This is a proposed duration, not a scheduled event. docs/mvp-launch-plan.md:46-53
+        - listitem [ref=e447]:
+          - strong [ref=e448]: "Resources:"
+          - text: One facilitator, a release candidate that passes the documented acceptance walkthrough, a consent and task script, a concise local-versus-hosted cost disclosure, and a completion/issue log. Do not retain prompt or output text, consistent with the plan. docs/mvp-implementation-guide.md:127-148; docs/mvp-launch-plan.md:59-82
+        - listitem [ref=e449]:
+          - strong [ref=e450]: "Task:"
+          - text: Have each participant complete one repeated prompt workflow, explain where processing occurred and who pays any inference charge, then say whether they would repeat the workflow.
+        - listitem [ref=e451]:
+          - strong [ref=e452]: "Decision rule:"
+          - text: Continue to a broader pilot only if at least four of five complete the workflow and at least four of five correctly explain the local or hosted route and its cost responsibility, with no unresolved critical issue involving data loss, credential exposure, or unintended hosted processing. Otherwise, fix the observed blocker and rerun before expanding.
+      - paragraph [ref=e453]: The cohort size and decision thresholds are proposed test criteria, not source-backed conversion goals. The launch plan's separate 80 percent targets are future targets, not results. No participants have been recruited, and no first customer, quote, conversion rate, or willingness-to-pay conclusion is evidenced. docs/mvp-launch-plan.md:46-82, 110-112
+    - generic [ref=e454]:
+      - heading "Engineering and AI token estimate" [level=2] [ref=e455]
+      - paragraph [ref=e456]:
+        - strong [ref=e457]: "Hypothesis, planning envelope:"
+        - text: A first release candidate matching the full documented MVP and its pre-pilot gates may require 1,100 / 1,450 / 1,800 hands-on engineering hours for low / expected / high scenarios. The expected total is the arithmetic midpoint, not a probability-weighted forecast. This range is an analyst decomposition of the stated feature and release scope, not a value found in the documents, a vendor quote, or a measured estimate. It carries high uncertainty because the platform matrix, exact provider subset, hosting, database, account architecture, and support model are undecided. docs/mvp-implementation-guide.md:5-17, 23-69, 71-125; docs/mvp-launch-plan.md:29-68
+      - table "Illustrative work-package effort scenarios, engineering hours" [ref=e458]:
+        - caption [ref=e459]: Illustrative work-package effort scenarios, engineering hours
+        - rowgroup [ref=e460]:
+          - row [ref=e461]:
+            - columnheader "Work package" [ref=e462]
+            - columnheader "Low" [ref=e463]
+            - columnheader "Expected" [ref=e464]
+            - columnheader "High" [ref=e465]
+            - columnheader "Scope basis" [ref=e466]
+        - rowgroup [ref=e467]:
+          - row [ref=e468]:
+            - rowheader "Product and release decisions, architecture" [ref=e469]
+            - cell "40" [ref=e470]
+            - cell "55" [ref=e471]
+            - cell "70" [ref=e472]
+            - cell "Framework, runtime, providers, data boundaries, pricing, ownership and support decisions." [ref=e473]
+          - row [ref=e474]:
+            - rowheader "Browser workspace, accessibility, local data, templates, imports and credential vault" [ref=e475]
+            - cell "280" [ref=e476]
+            - cell "340" [ref=e477]
+            - cell "400" [ref=e478]
+            - cell "Setup flow, workspace, IndexedDB, file parsing, exports, credential management, responsive and accessible states." [ref=e479]
+          - row [ref=e480]:
+            - rowheader "Provider integrations, Ollama adapter and approved installer path" [ref=e481]
+            - cell "180" [ref=e482]
+            - cell "240" [ref=e483]
+            - cell "300" [ref=e484]
+            - cell "Multiple provider adapters, model capability checks, local route, install approval, progress and recovery." [ref=e485]
+          - row [ref=e486]:
+            - rowheader "Pipeline and SSR" [ref=e487]
+            - cell "90" [ref=e488]
+            - cell "120" [ref=e489]
+            - cell "150" [ref=e490]
+            - cell "Ordered steps, cancellation, partial results, vector validation, versioned anchors and PMF details." [ref=e491]
+          - row [ref=e492]:
+            - rowheader "Account API, passkeys, billing and public URL retrieval" [ref=e493]
+            - cell "220" [ref=e494]
+            - cell "290" [ref=e495]
+            - cell "360" [ref=e496]
+            - cell "Account lifecycle, hosted checkout, webhooks, entitlements, deletion and hardened URL import." [ref=e497]
+          - row [ref=e498]:
+            - rowheader "Integration, security, compatibility and release qualification" [ref=e499]
+            - cell "290" [ref=e500]
+            - cell "405" [ref=e501]
+            - cell "520" [ref=e502]
+            - cell "Cross-component acceptance, security and privacy review, payment sandbox, accessibility, recovery and launch gates." [ref=e503]
+          - row [ref=e504]:
+            - rowheader "Total planning envelope" [ref=e505]
+            - cell "1,100" [ref=e506]
+            - cell "1,450" [ref=e507]
+            - cell "1,800" [ref=e508]
+            - cell "Sum of the work-package scenarios." [ref=e509]
+      - paragraph [ref=e510]: At an assumed 40 hours per week, the low / expected / high totals are 27.5 / 36.25 / 45 person-weeks before any schedule overhead or customer-recruitment delay. It is not a promised calendar schedule. The guide requires separate evidence for browser, provider, Ollama-platform, payment, security, accessibility, and deployment checks. docs/mvp-implementation-guide.md:111-148; docs/mvp-launch-plan.md:46-68
+      - heading "AI token record" [level=3] [ref=e511]
+      - paragraph [ref=e512]:
+        - text: Future coding-model input and output token counts are
+        - strong [ref=e513]: NOT COMPUTED
+        - text: for every scenario. No coding model, development workflow, prompt volume, or build-task decomposition into model calls is specified.
+      - table "Future build-token forecast" [ref=e514]:
+        - caption [ref=e515]: Future build-token forecast
+        - rowgroup [ref=e516]:
+          - row [ref=e517]:
+            - columnheader "Phase" [ref=e518]
+            - columnheader "Low" [ref=e519]
+            - columnheader "Expected" [ref=e520]
+            - columnheader "High" [ref=e521]
+            - columnheader "Reason not computed" [ref=e522]
+        - rowgroup [ref=e523]:
+          - row [ref=e524]:
+            - rowheader "Product decisions and architecture" [ref=e525]
+            - cell "NOT COMPUTED" [ref=e526]
+            - cell "NOT COMPUTED" [ref=e527]
+            - cell "NOT COMPUTED" [ref=e528]
+            - cell "No model or prompt workflow chosen." [ref=e529]
+          - row [ref=e530]:
+            - rowheader "Browser workspace and local data" [ref=e531]
+            - cell "NOT COMPUTED" [ref=e532]
+            - cell "NOT COMPUTED" [ref=e533]
+            - cell "NOT COMPUTED" [ref=e534]
+            - cell "Feature-level model usage is unknown." [ref=e535]
+          - row [ref=e536]:
+            - rowheader "Provider integrations and Ollama" [ref=e537]
+            - cell "NOT COMPUTED" [ref=e538]
+            - cell "NOT COMPUTED" [ref=e539]
+            - cell "NOT COMPUTED" [ref=e540]
+            - cell "Provider subset and coding workflow are unresolved." [ref=e541]
+          - row [ref=e542]:
+            - rowheader "Pipeline and SSR" [ref=e543]
+            - cell "NOT COMPUTED" [ref=e544]
+            - cell "NOT COMPUTED" [ref=e545]
+            - cell "NOT COMPUTED" [ref=e546]
+            - cell "Implementation and rework volume are unknown." [ref=e547]
+          - row [ref=e548]:
+            - rowheader "Account, billing and URL retrieval" [ref=e549]
+            - cell "NOT COMPUTED" [ref=e550]
+            - cell "NOT COMPUTED" [ref=e551]
+            - cell "NOT COMPUTED" [ref=e552]
+            - cell "Vendor and application architecture are unresolved." [ref=e553]
+          - row [ref=e554]:
+            - rowheader "Integration and release qualification" [ref=e555]
+            - cell "NOT COMPUTED" [ref=e556]
+            - cell "NOT COMPUTED" [ref=e557]
+            - cell "NOT COMPUTED" [ref=e558]
+            - cell "Test, review and remediation workload is not measured." [ref=e559]
+      - paragraph [ref=e560]:
+        - strong [ref=e561]: "This analysis run, observed locally:"
+        - text: llama3.2:latest returned 207 prompt-evaluation and 33 generated tokens for the single synthetic response. embeddinggemma:300m reported prompt_eval_count=353 for 31 embedded inputs. These run-specific counts are not a forecast of application development or customer usage.
+    - generic [ref=e562]:
+      - 'heading "Project budget: start to first customer" [level=2] [ref=e563]'
+      - paragraph [ref=e564]:
+        - strong [ref=e565]: "Engineering wage-equivalent scenario:"
+        - text: The U.S. Bureau of Labor Statistics reported a May 2025 median hourly wage of $65.38 for software developers. Applying that national employee wage benchmark to the low / expected / high planning hours gives $71,918 / $94,801 / $117,684 in wage-equivalent labor. This arithmetic is a planning comparison, not a contractor rate, loaded payroll cost, local Omaha rate, or project quote. The BLS figure was accessed 2026-12-07.
+        - link "BLS Occupational Employment and Wage Statistics, May 2025" [ref=e566] [cursor=pointer]:
+          - /url: https://www.bls.gov/news.release/archives/ocwage_05152026.htm
+        - text: .
+      - table "Budget scenarios by cost type, USD" [ref=e567]:
+        - caption [ref=e568]: Budget scenarios by cost type, USD
+        - rowgroup [ref=e569]:
+          - row [ref=e570]:
+            - columnheader "Cost type" [ref=e571]
+            - columnheader "Low" [ref=e572]
+            - columnheader "Expected" [ref=e573]
+            - columnheader "High" [ref=e574]
+            - columnheader "Basis or missing input" [ref=e575]
+        - rowgroup [ref=e576]:
+          - row [ref=e577]:
+            - rowheader "One-time engineering labor, wage-equivalent only" [ref=e578]
+            - cell "$71,918" [ref=e579]
+            - cell "$94,801" [ref=e580]
+            - cell "$117,684" [ref=e581]
+            - cell "Planning hours multiplied by the national median wage; excludes benefits and non-engineering work." [ref=e582]
+          - row [ref=e583]:
+            - rowheader "One-time external security, accessibility, legal, or privacy review" [ref=e584]
+            - cell "NOT COMPUTED" [ref=e585]
+            - cell "NOT COMPUTED" [ref=e586]
+            - cell "NOT COMPUTED" [ref=e587]
+            - cell "Scope and providers are not selected." [ref=e588]
+          - row [ref=e589]:
+            - rowheader "One-time setup, hardware, or model acquisition" [ref=e590]
+            - cell "NOT COMPUTED" [ref=e591]
+            - cell "NOT COMPUTED" [ref=e592]
+            - cell "NOT COMPUTED" [ref=e593]
+            - cell "Hardware, downloads, and setup needs are unknown." [ref=e594]
+          - row [ref=e595]:
+            - rowheader "Recurring hosting, database, accounts, monitoring, support, and domain" [ref=e596]
+            - cell "NOT COMPUTED" [ref=e597]
+            - cell "NOT COMPUTED" [ref=e598]
+            - cell "NOT COMPUTED" [ref=e599]
+            - cell "Vendors, usage, retention, support load, and schedule are not specified." [ref=e600]
+          - row [ref=e601]:
+            - rowheader "Recurring payment fees, tax handling, and customer acquisition" [ref=e602]
+            - cell "NOT COMPUTED" [ref=e603]
+            - cell "NOT COMPUTED" [ref=e604]
+            - cell "NOT COMPUTED" [ref=e605]
+            - cell "Price, payment service, geography, channel, and pilot size are undecided." [ref=e606]
+          - row [ref=e607]:
+            - rowheader "Optional hosted inference paid by users" [ref=e608]
+            - cell "NOT COMPUTED" [ref=e609]
+            - cell "NOT COMPUTED" [ref=e610]
+            - cell "NOT COMPUTED" [ref=e611]
+            - cell "User-selected providers and model/request mix are unknown. Documents separate these charges from the subscription." [ref=e612]
+          - row [ref=e613]:
+            - rowheader "Optional local inference and Ollama support" [ref=e614]
+            - cell "NOT COMPUTED" [ref=e615]
+            - cell "NOT COMPUTED" [ref=e616]
+            - cell "NOT COMPUTED" [ref=e617]
+            - cell "Hardware, electricity, model downloads, and compatibility support are not estimated." [ref=e618]
+          - row [ref=e619]:
+            - rowheader "All-in start-to-first-customer cost" [ref=e620]
+            - cell "NOT COMPUTED" [ref=e621]
+            - cell "NOT COMPUTED" [ref=e622]
+            - cell "NOT COMPUTED" [ref=e623]
+            - cell "The labor figure is only a wage-equivalent; all other listed categories are unresolved." [ref=e624]
+      - paragraph [ref=e625]:
+        - strong [ref=e626]: "All-in start-to-first-customer cash budget: NOT COMPUTED."
+        - text: The wage-equivalent scenario omits employer costs, non-engineering work, external review, cloud operations, payments, support, customer acquisition, and any hardware or model downloads. The launch plan's one-to-two-week closed pilot is a planning assumption for pilot duration, not a date or a cost estimate. docs/mvp-implementation-guide.md:9-21, 111-125; docs/mvp-launch-plan.md:29-53, 86-94, 110-112
+    - generic [ref=e627]:
+      - heading "Sources and method" [level=2] [ref=e628]
+      - heading "Selected input inventory" [level=3] [ref=e629]
+      - paragraph [ref=e630]: "The selected directory was canonicalized within the repository and contained these five eligible text files, processed in sorted path order:"
+      - list [ref=e631]:
+        - listitem [ref=e632]:
+          - code [ref=e633]: docs/README.md
+          - text: ", 26 lines"
+        - listitem [ref=e634]:
+          - code [ref=e635]: docs/mvp-implementation-guide.md
+          - text: ", 149 lines"
+        - listitem [ref=e636]:
+          - code [ref=e637]: docs/mvp-launch-plan.md
+          - text: ", 112 lines"
+        - listitem [ref=e638]:
+          - code [ref=e639]: docs/mvp-product-spec.md
+          - text: ", 214 lines"
+        - listitem [ref=e640]:
+          - code [ref=e641]: docs/mvp-technical-design.md
+          - text: ", 208 lines"
+      - paragraph [ref=e642]: No file was excluded from this inventory. No binary or unsupported file was present. The local repository README describes the project as a design workspace without an application implementation, and the documentation index says the launch plan is proposed and unexecuted. README.md:3, 22-24; docs/README.md:3, 24-26
+      - heading "Repository and attribution evidence" [level=3] [ref=e643]
+      - paragraph [ref=e644]: Local Git inspection identified branch main and revision 6d08a7ca4dbc5df793ea451f20daaf4c3e812b03, with no configured remote URL. The root README identifies the project but does not name a project author or maintainer. A commit author is not sufficient evidence for project authorship, so the report uses the required label Not identified from available repository evidence. The report author attribution follows the supplied report template.
+      - heading "Method and model status" [level=3] [ref=e645]
+      - paragraph [ref=e646]:
+        - text: The linked
+        - link "concept-analysis.md prompt" [ref=e647] [cursor=pointer]:
+          - /url: https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/concept-analysis.md
+        - text: was fetched from upstream main on 2026-12-07. The URL is branch-based and not pinned to a commit.
+      - list [ref=e648]:
+        - listitem [ref=e649]:
+          - text: "The local customer_opinion.md file was missing. The specified upstream raw file was reachable and fetched on 2026-12-07:"
+          - link "customer_opinion.md on upstream main" [ref=e650] [cursor=pointer]:
+            - /url: https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/customer_opinion.md
+          - text: . The supplied invocation's fixed anchor sets and stricter evidence safeguards were used. The upstream method's approximate reliability and KS statements remain unverified claims, not reproduced findings.
+        - listitem [ref=e651]: The local pre-mortem-with-prompts.md file was missing. The exact report-specific HTML structure, company profile and asset requirements in the supplied analysis template were applied. The template's stylesheet URL and deferred script reference are recorded in the report source; their hosted availability, loading and behavior were not verified.
+        - listitem [ref=e652]:
+          - text: The current
+          - link "Ollama embedding endpoint documentation" [ref=e653] [cursor=pointer]:
+            - /url: https://docs.ollama.com/api/embed
+          - text: was fetched on 2026-12-07. It documents POST /api/embed, text or array input, truncate behavior, and model/embeddings response fields. This run explicitly set truncate=false and inspected the actual response fields and vectors.
+        - listitem [ref=e654]: The generation and embedding calls ran only against the local Ollama endpoint. No concept text was sent to web search or a hosted model. Public lookups for this run covered the referenced method, API contract, and generic wage benchmark. No AI vendor rates were checked.
+      - heading "Evidence limits" [level=3] [ref=e655]
+      - list [ref=e656]:
+        - listitem [ref=e657]: Every product statement is attributed to selected source files. Requirements and planned behaviors are not treated as proof of implementation.
+        - listitem [ref=e658]: All spend, labor hours, audience fit, and purchase intent beyond the cited source are identified as hypotheses or not computed. The wage-equivalent is a transparent calculation using the stated scenario and public BLS rate.
+        - listitem [ref=e659]: No test suite, browser session, external provider, payment sandbox, security assessment, accessibility audit, or production deployment was run. There is no application source or test script in the current repository snapshot. This report's static structure and required content were checked after saving.
+    - generic [ref=e660]:
+      - heading "Solo unpaid AI-vibe-coder budget" [level=2] [ref=e661]
+      - paragraph [ref=e662]:
+        - strong [ref=e663]: "Time budget hypothesis:"
+        - text: If one person completes the same full MVP scope alone, the low / expected / high planning envelope remains 1,100 / 1,450 / 1,800 hours. At an assumed 15 hours per week, that is about 73.3 / 96.7 / 120 weeks, before breaks, rework, support, customer recruitment, or waiting on product decisions. AI assistance is not assigned an unmeasured productivity discount.
+      - paragraph [ref=e664]:
+        - strong [ref=e665]: "Cash outlay:"
+        - text: NOT COMPUTED. Existing local model availability does not establish that future hardware, electricity, hosted accounts, domain, database, hosting, payment, support, or legal costs are zero. The source docs choose none of those vendors or prices. User-paid hosted inference remains separate from an application subscription. docs/README.md:18-22; docs/mvp-implementation-guide.md:9-21; docs/mvp-technical-design.md:17-20, 87-92, 193-195
+      - paragraph [ref=e666]:
+        - strong [ref=e667]: "Opportunity-cost reference:"
+        - text: The low / expected / high time budgets of 1,100 / 1,450 / 1,800 hours correspond to the $71,918 / $94,801 / $117,684 national wage-equivalent scenario in the previous section. This is not a bill, forecast of revenue, or claim about the value of unpaid work. It makes the time commitment visible while leaving actual cash requirements unresolved.
+      - paragraph [ref=e668]:
+        - text: A lower-risk first milestone is to resolve the provider/platform and pricing decisions, then narrow the initial pilot to one repeated workflow and a verified support matrix. This is a
+        - strong [ref=e669]: Hypothesis
+        - text: for reducing early delivery uncertainty, not a change already approved by the documents. The launch plan requires a release candidate and acceptance walkthrough before pilot invitations. docs/mvp-implementation-guide.md:5-17, 127-148; docs/mvp-launch-plan.md:57-68
+  - contentinfo [ref=e670]:
+    - paragraph [ref=e671]:
+      - text: myTech.Today · Professional IT Services · Serving Omaha and Lincoln ·
+      - link "mytech.today" [ref=e672] [cursor=pointer]:
+        - /url: https://mytech.today
