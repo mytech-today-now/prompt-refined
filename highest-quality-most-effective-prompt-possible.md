@@ -37,8 +37,27 @@ ORIGINAL PROMPT:
 <<< SOFTWARE DEVELOPMENT REQUEST START >>>
 
 [
+generate a 'new prompt template':"".\concept-analysis.md"" that takes a file or directory full of files as input, the work is against the local repo, and the output is a new file:"C:\GitHub\prompt-refined\ai-prompts\concept-analysis_YYYY-MM-DD-HH-MM-SS.html"
 
-prompt goes here.
+The template will analyze the file using:"https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/customer_opinion.md" prompt template to determine the customer opinion of the concept.
+
+The template:"https://raw.githubusercontent.com/mytech-today-now/prompt-refined/refs/heads/main/customer_opinion.md" will use the Local Ollama with embeddinggemma model to process the features of the template.
+
+The template:"concept-analysis.md" will also generate all of the other categories:""
+
+1. Summary
+2. Synthetic persona and response
+3. Local embedding rating
+4. What the documents say
+5. First-customer hypothesis
+6. Engineering and AI token estimate
+7. Project budget: start to first customer
+8. Sources and method
+9. Solo unpaid AI-vibe-coder budget
+
+""
+
+
 
 ]
 

@@ -4,6 +4,8 @@ Reusable AI prompts and guidance for prompt refinement, software development wor
 
 This is a collection of prompt and source files, not an application with a runtime installation command. To try a prompt, open its Markdown file, follow the input instructions inside it, and paste the prompt with your task and relevant context into an LLM that accepts long prompts. Review the result against your project before acting on it. A prompt can guide work, but it does not verify the generated result.
 
+For example, open the [prompt refinement template](highest-quality-most-effective-prompt-possible.md), replace the request between its markers with a task such as “Add CSV export while preserving the report's current filters,” and submit the filled template with relevant project context to an LLM. Review the returned prompt, then use it with a coding assistant in the target repository.
+
 ## Choose a starting point
 
 | If you want to... | Start with |
@@ -52,5 +54,9 @@ The prompts themselves need no package installation. `npm` dependencies are for 
 - [Changelog](CHANGELOG.md) records repository changes.
 - [Repository maintenance guide](AGENTS.md) documents report and asset requirements.
 - [Open an issue](https://github.com/mytech-today-now/prompt-refined/issues) to report a problem or discuss a change.
+
+## Version and releases
+
+The repository has a [`v1.0.0` source tag](https://github.com/mytech-today-now/prompt-refined/tree/v1.0.0). A Git tag identifies a source snapshot; it is not a GitHub Release. The [Releases page](https://github.com/mytech-today-now/prompt-refined/releases) currently has no published release entry. Browse [all tags](https://github.com/mytech-today-now/prompt-refined/tags) for tagged source snapshots.
 
 This checkout has no separate `CONTRIBUTING.md`. Review `AGENTS.md` before changing shared assets or report-generation prompts.
